@@ -1,0 +1,6 @@
+@dv_apicommerce_HostAddress = http://localhost:5052
+
+GET {{dv_apicommerce_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
